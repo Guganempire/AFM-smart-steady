@@ -1,0 +1,6 @@
+{
+  "name": "AFM Exam Prep — MBA Sem 1",
+  "description": "MBA General Semester 1 Accounting for Managers exam preparation studio with simplified learning outcomes, official specimen formats, interactive Debtors/Creditors and Dr/Cr builders, auto-calculated totals, and instant correct/wrong grading.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
